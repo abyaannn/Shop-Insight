@@ -1,0 +1,293 @@
+TY  - JOUR
+AU  - Albassam, S.
+AU  - Alqahtani, A.
+AU  - Alazba, A.
+PY  - 2026
+TI  - Retail sales forecasting using tree-based machine learning models: An empirical study of preprocessing configurations and feature ablation
+JO  - Applied Sciences
+VL  - 16
+IS  - 15
+SP  - 7556
+DO  - 10.3390/app16157556
+UR  - https://doi.org/10.3390/app16157556
+ER  - 
+
+TY  - JOUR
+AU  - Astarani, I. G. A. R.
+AU  - Rahayuda, I. G. S.
+PY  - 2025
+TI  - Analisis perbandingan XGBoost dan LightGBM dalam prediksi penjualan ritel Walmart Store Sales
+JO  - Jurnal Nasional Teknologi Informasi dan Aplikasinya (JNATIA)
+VL  - 3
+IS  - 4
+SP  - 717
+EP  - 728
+DO  - 10.24843/JNATIA.2025.v03.i04.p01
+UR  - https://doi.org/10.24843/JNATIA.2025.v03.i04.p01
+ER  - 
+
+TY  - DATA
+AU  - BakiTacos
+PY  - 2025
+TI  - Indonesia e-commerce sales & shipping 2023–2025 (Version 6) [Data set]
+PB  - Kaggle
+UR  - https://www.kaggle.com/datasets/bakitacos/indonesia-e-commerce-sales-and-shipping-20232025
+ER  - 
+
+TY  - CONF
+AU  - Chen, T.
+AU  - Guestrin, C.
+PY  - 2016
+TI  - XGBoost: A scalable tree boosting system
+JO  - Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining
+SP  - 785
+EP  - 794
+PB  - Association for Computing Machinery
+DO  - 10.1145/2939672.2939785
+UR  - https://doi.org/10.1145/2939672.2939785
+ER  - 
+
+TY  - JOUR
+AU  - Dankorpho, P.
+PY  - 2024
+TI  - Sales forecasting for retail business using XGBoost algorithm
+JO  - Journal of Computer Science and Technology Studies
+VL  - 6
+IS  - 2
+SP  - 136
+EP  - 141
+DO  - 10.32996/jcsts.2024.6.2.15
+UR  - https://doi.org/10.32996/jcsts.2024.6.2.15
+ER  - 
+
+TY  - JOUR
+AU  - Ferdinansyah, E. T.
+AU  - Roffi, M.
+AU  - Ramadhan, R.
+AU  - Prasiwiningrum, E.
+PY  - 2026
+TI  - Comparative analysis of ARIMA and Facebook Prophet algorithms for e-commerce product sales forecasting
+JO  - Journal Collabits
+VL  - 3
+IS  - 1
+SP  - 87
+EP  - 95
+UR  - https://publikasi.mercubuana.ac.id/index.php/collabits/article/view/37651
+ER  - 
+
+TY  - JOUR
+AU  - Friedman, J. H.
+PY  - 2001
+TI  - Greedy function approximation: A gradient boosting machine
+JO  - The Annals of Statistics
+VL  - 29
+IS  - 5
+SP  - 1189
+EP  - 1232
+DO  - 10.1214/aos/1013203451
+UR  - https://doi.org/10.1214/aos/1013203451
+ER  - 
+
+TY  - BOOK
+AU  - Hyndman, R. J.
+AU  - Athanasopoulos, G.
+PY  - 2021
+TI  - Forecasting: Principles and practice (3rd ed.)
+PB  - OTexts
+UR  - https://otexts.com/fpp3/
+ER  - 
+
+TY  - JOUR
+AU  - Ibrahim, A. N.
+AU  - Nada, D. Q.
+AU  - Nurdiansyah, R.
+AU  - Andoko
+PY  - 2026
+TI  - Optimization of XGBoost hyperparameters using three-dimensional learning AVOA for retail demand prediction
+JO  - Jurnal Teknik Industri
+VL  - 28
+IS  - 1
+SP  - 1
+EP  - 12
+DO  - 10.9744/jti.28.1.1-12
+UR  - https://doi.org/10.9744/jti.28.1.1-12
+ER  - 
+
+TY  - JOUR
+AU  - Nagadevi, S.
+AU  - Abirami, G.
+AU  - Vidhya, R.
+AU  - Selvakumar, S.
+AU  - Vijayalakshmi, C.
+PY  - 2025
+TI  - XGBoost-based demand forecasting in supply chain management using machine learning algorithm
+JO  - International Journal of Interactive Mobile Technologies (iJIM)
+VL  - 19
+IS  - 18
+SP  - 161
+EP  - 174
+DO  - 10.3991/ijim.v19i18.57253
+UR  - https://doi.org/10.3991/ijim.v19i18.57253
+ER  - 
+
+TY  - JOUR
+AU  - Nurak, Y. M.
+AU  - Iriananda, S. W.
+AU  - Marisa, F.
+PY  - 2025
+TI  - Prediksi penjualan Warung Kopi OI menggunakan metode random forest dan XGBoost
+JO  - JATI (Jurnal Mahasiswa Teknik Informatika)
+VL  - 9
+IS  - 4
+SP  - 5796
+EP  - 5802
+DO  - 10.36040/jati.v9i4.13922
+UR  - https://doi.org/10.36040/jati.v9i4.13922
+ER  - 
+
+TY  - JOUR
+AU  - Panarese, A.
+AU  - Settanni, G.
+AU  - Vitti, V.
+AU  - Galiano, A.
+PY  - 2022
+TI  - Developing and preliminary testing of a machine learning-based platform for sales forecasting using a gradient boosting approach
+JO  - Applied Sciences
+VL  - 12
+IS  - 21
+SP  - 11054
+DO  - 10.3390/app122111054
+UR  - https://doi.org/10.3390/app122111054
+ER  - 
+
+TY  - JOUR
+AU  - Pedregosa, F.
+AU  - Varoquaux, G.
+AU  - Gramfort, A.
+AU  - Michel, V.
+AU  - Thirion, B.
+AU  - Grisel, O.
+AU  - Blondel, M.
+AU  - Prettenhofer, P.
+AU  - Weiss, R.
+AU  - Dubourg, V.
+AU  - Vanderplas, J.
+AU  - Passos, A.
+AU  - Cournapeau, D.
+AU  - Brucher, M.
+AU  - Perrot, M.
+AU  - Duchesnay, É.
+PY  - 2011
+TI  - Scikit-learn: Machine learning in Python
+JO  - Journal of Machine Learning Research
+VL  - 12
+SP  - 2825
+EP  - 2830
+UR  - https://jmlr.org/papers/v12/pedregosa11a.html
+ER  - 
+
+TY  - JOUR
+AU  - Sattar, M. U.
+AU  - Dattana, V.
+AU  - Hasan, R.
+AU  - Mahmood, S.
+AU  - Khan, H. W.
+AU  - Hussain, S.
+PY  - 2025
+TI  - Enhancing supply chain management: A comparative study of machine learning techniques with cost-accuracy and ESG-based evaluation for forecasting and risk mitigation
+JO  - Sustainability
+VL  - 17
+IS  - 13
+SP  - 5772
+DO  - 10.3390/su17135772
+UR  - https://doi.org/10.3390/su17135772
+ER  - 
+
+TY  - JOUR
+AU  - Shaheryar, M. Z.
+AU  - Alharairi, M.
+AU  - Amin, S. H.
+AU  - Zolfaghari, S.
+PY  - 2026
+TI  - A machine learning framework: E-commerce retail sales forecasting with external weather features
+JO  - Logistics
+VL  - 10
+IS  - 9
+SP  - 214
+DO  - 10.3390/logistics10090214
+UR  - https://doi.org/10.3390/logistics10090214
+ER  - 
+
+TY  - JOUR
+AU  - Shakil, M. A. N.
+AU  - Hossain, M. N.
+AU  - Chowdhury, S. A.
+AU  - Mahmud, S.
+AU  - Hossain, M. M.
+PY  - 2026
+TI  - A predictive analytics-integrated guaranteed service framework for multi-echelon safety stock optimization
+JO  - PLOS ONE
+VL  - 21
+IS  - 12
+SP  - e0363894
+DO  - 10.1371/journal.pone.0363894
+UR  - https://doi.org/10.1371/journal.pone.0363894
+ER  - 
+
+TY  - JOUR
+AU  - Sulastri, H.
+AU  - Gustiyandi, Z.
+AU  - Aradea
+PY  - 2025
+TI  - Prediksi penjualan produk menggunakan algoritma Xtreme Gradient Boosting
+JO  - Jurnal Rekayasa Teknologi Informasi (JURTI)
+VL  - 9
+IS  - 1
+SP  - 20
+EP  - 29
+DO  - 10.30872/jurti.v9i1.20419
+UR  - https://doi.org/10.30872/jurti.v9i1.20419
+ER  - 
+
+TY  - JOUR
+AU  - Wijaya, H.
+AU  - Hostiadi, D. P.
+AU  - Triandini, E.
+PY  - 2024
+TI  - Optimization XGBoost algorithm using parameter tunning in retail sales prediction
+JO  - Jurnal Nasional Pendidikan Teknik Informatika: JANAPATI
+VL  - 13
+IS  - 3
+SP  - 769
+EP  - 786
+DO  - 10.23887/janapati.v13i3.82214
+UR  - https://doi.org/10.23887/janapati.v13i3.82214
+ER  - 
+
+TY  - JOUR
+AU  - Winurputra, R.
+AU  - Ratnawati, D. E.
+PY  - 2025
+TI  - Peramalan penjualan produk menggunakan extreme gradient boosting (XGBoost) dan kerangka kerja CRISP-DM untuk pengoptimalan manajemen persediaan (Studi kasus: UB Mart)
+JO  - Jurnal Teknologi Informasi dan Ilmu Komputer (JTIIK)
+VL  - 12
+IS  - 2
+SP  - 417
+EP  - 428
+DO  - 10.25126/jtiik.2025129451
+UR  - https://doi.org/10.25126/jtiik.2025129451
+ER  - 
+
+TY  - JOUR
+AU  - Zhang, M.
+AU  - Wu, L.
+PY  - 2025
+TI  - Sales forecasting and data-driven marketing strategies for e-commerce platforms using XGBoost
+JO  - International Journal of Intelligent Information Technologies (IJIIT)
+VL  - 21
+IS  - 1
+SP  - 1
+EP  - 21
+DO  - 10.4018/IJIIT.382563
+UR  - https://doi.org/10.4018/IJIIT.382563
+ER  - 
