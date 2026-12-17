@@ -12,9 +12,14 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
-        //
+        $middleware->trustProxies(at: '*');
     })
     ->withExceptions(function (Exceptions $exceptions): void {
+        $exceptions->report(function (\Throwable $e): void {
+            $prev = $e->getPrevious() ? ' | PREV: '.$e->getPrevious()->getMessage() : '';
+            error_log('[SHOP_INSIGHT_ERR] '.get_class($e).': '.$e->getMessage().$prev.' @ '.$e->getFile().':'.$e->getLine());
+        })->stop();
+
         $exceptions->shouldRenderJsonWhen(
             fn (Request $request) => $request->is('api/*') || $request->expectsJson(),
         );
